@@ -1,0 +1,565 @@
+commit 79a31d616bbeca56bbff66fdd88d65a1aea38b54
+Author:     KVHIEE <kpg9833@students.uc-bcf.edu.ph>
+AuthorDate: 2026-11-10 04:37:18 +0000
+Commit:     KVHIEE <kpg9833@students.uc-bcf.edu.ph>
+CommitDate: 2026-11-10 04:37:18 +0000
+
+    update
+
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..715d009
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,8 @@
++<h1></h1>
++<h2></h2>
++<p></p>
++<div></div>
++<header></header>
++<nav></nav>
++<main></main>
++<footer></footer>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
+new file mode 100644
+index 0000000..7d21818
+--- /dev/null
++++ b/emmet-laboratory/02-classes-ids.html
+@@ -0,0 +1,50 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <div id="container"></div>
++    <div class="card featured"></div>
++    <section id="about" class="content-section"></section>
++    <ul>
++        <li></li>
++    </ul>
++    <nav>
++        <ul>
++            <li><nav>
++                <ul>
++                    <li></li>
++                    <li></li>
++                    <li></li>
++                    <li></li>
++                    <li></li>
++                </ul>
++            </nav></li>
++        </ul>
++    </nav>
++    <h1><h1></h1>
++    <h2></h2>
++    <p></p>
++    <p></p></h1>
++    <p></p>
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++    <div></div>
++    <div></div>
++    <div></div>
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++    <h1>Web Technologies</h1>
++    <p>Welcome to my webpage.</p>
++    <h1>My Web development Journey</h1>
++    <p>I am learning HTML, CSS, Javascript, and web development.</p>
++</body>
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..da6d77d
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,48 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <ul>
++        <li class="item1"></li>
++        <li class="item2"></li>
++        <li class="item3"></li>
++        <li class="item4"></li>
++        <li class="item5"></li>
++    </ul>
++    <ul>
++        <li>Home</li>
++        <li>About</li>
++        <li>Services</li>
++        <li>Projects</li>
++        <li>Contact</li>
++    </ul>
++    <nav>
++        <ul>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++        </ul>
++    </nav>
++    <nav>
++        <ul>
++            <li>Home</li>
++            <li>About</li>
++            <li>Portfolio</li>
++            <li>Services</li>
++            <li>Contact</li>
++            <a href="">Menu 1</a>
++        </ul>
++    </nav>
++    <input type="text">
++    <input type="text" placeholder="Enter your name">
++    <input type="email" placeholder="Enter your email">
++    <img src="images/prtofile.jpg" alt="Profile Photo">
++    <a href="https://www.google.com">Google</a>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..fac217b
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,16 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <input type="text" name="" id="">
++    <input type="email" name="" id="">
++    <input type="password" name="" id="">
++    <input type="checkbox" name="" id="">
++    <input type="radio" name="" id="">
++    <input type="submit" value="">
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+new file mode 100644
+index 0000000..78d64fd
+--- /dev/null
++++ b/emmet-laboratory/05-semantic.html
+@@ -0,0 +1,37 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1></h1>
++    nav>ul?<li><a href=""></a></li>
++    <li><a href=""></a></li>
++    <li><a href=""></a></li>
++    <li><a href=""></a></li>
++    <main>
++        <section>
++            <article></article>
++        </section>
++    </main>
++    <footer>
++        <p></p>
++    </footer>
++    <div class="container">
++        <header>
++            <h1>My Portfolio</h1>
++            <p>Web Developer</p>
++            <nav>
++                <ul>
++                    <li><a href="">Menu 1</a></li>
++                    <li><a href="">Menu 2</a></li>
++                    <li><a href="">Menu 3</a></li>
++                    <li><a href="">Menu 4</a></li>
++                </ul>
++            </nav>
++        </header>
++    </div>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+new file mode 100644
+index 0000000..071178e
+--- /dev/null
++++ b/emmet-laboratory/portfolio.html
+@@ -0,0 +1,322 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>My Student Profile</title>
++</head>
++<body>
++      <style>
++        * {
++            margin: 0;
++            padding: 0;
++            box-sizing: border-box;
++            font-family: Arial, sans-serif;
++        }
++
++        html {
++            scroll-behavior: smooth;
++        }
++
++        body {
++            background-color: #f4f4f4;
++            color: #333;
++            line-height: 1.6;
++        }
++
++        /* Header */
++        header {
++            background-color: #243b55;
++            color: white;
++            text-align: center;
++            padding: 30px;
++        }
++
++        header h1 {
++            font-size: 32px;
++        }
++
++        /* Navigation */
++        nav {
++            background-color: #141e30;
++            padding: 15px;
++            text-align: center;
++        }
++
++        nav a {
++            color: white;
++            text-decoration: none;
++            margin: 15px;
++            font-weight: bold;
++        }
++
++        nav a:hover {
++            color: #00c6ff;
++        }
++
++        /* Sections */
++        section {
++            padding: 40px 20px;
++            max-width: 1000px;
++            margin: auto;
++        }
++
++        h2 {
++            color: #243b55;
++            margin-bottom: 20px;
++            text-align: center;
++        }
++
++        /* About */
++        .about-content {
++            text-align: center;
++        }
++
++        .profile {
++            width: 150px;
++            height: 150px;
++            border-radius: 50%;
++            object-fit: cover;
++            margin-bottom: 15px;
++        }
++
++        /* Skills */
++        .skills-list {
++            display: flex;
++            justify-content: center;
++            flex-wrap: wrap;
++            gap: 15px;
++            list-style: none;
++        }
++
++        .skills-list li {
++            background-color: #243b55;
++            color: white;
++            padding: 12px 25px;
++            border-radius: 5px;
++        }
++
++        /* Projects */
++        .projects-container {
++            display: flex;
++            justify-content: center;
++            flex-wrap: wrap;
++            gap: 20px;
++        }
++
++        .project-card {
++            background-color: white;
++            padding: 20px;
++            width: 280px;
++            border-radius: 8px;
++            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
++        }
++
++        .project-card h3 {
++            color: #243b55;
++            margin-bottom: 10px;
++        }
++
++        .project-card a {
++            display: inline-block;
++            margin-top: 10px;
++            color: #0077cc;
++            text-decoration: none;
++        }
++
++        .project-card a:hover {
++            text-decoration: underline;
++        }
++
++        /* Contact */
++        form {
++            max-width: 600px;
++            margin: auto;
++        }
++
++        input, textarea {
++            width: 100%;
++            padding: 12px;
++            margin-bottom: 15px;
++            border: 1px solid #ccc;
++            border-radius: 5px;
++        }
++
++        textarea {
++            height: 120px;
++            resize: vertical;
++        }
++
++        button {
++            background-color: #243b55;
++            color: white;
++            padding: 12px 25px;
++            border: none;
++            border-radius: 5px;
++            cursor: pointer;
++        }
++
++        button:hover {
++            background-color: #141e30;
++        }
++
++        /* Footer */
++        footer {
++            background-color: #141e30;
++            color: white;
++            text-align: center;
++            padding: 20px;
++            margin-top: 30px;
++        }
++
++        @media (max-width: 600px) {
++            nav a {
++                display: inline-block;
++                margin: 5px;
++            }
++
++            .project-card {
++                width: 100%;
++            }
++        }
++    </style>
++</head>
++
++<body>
++
++    
++    <header id="home">
++        <h1>Juan Dela Cruz</h1>
++        <p>Hello! Welcome to my Student Portfolio</p>
++        <p>I am a student learning web development.</p>
++    </header>
++
++    
++    <nav>
++        <a href="#home">Home</a>
++        <a href="#about">About</a>
++        <a href="#skills">Skills</a>
++        <a href="#projects">Projects</a>
++        <a href="#contact">Contact</a>
++    </nav>
++
++
++    <section id="about">
++        <h2>About Me</h2>
++
++        <div class="about-content">
++            <img
++                src="https://via.placeholder.com/150"
++                alt="My Profile Picture"
++                class="profile"
++            >
++
++            <p>
++                Hi! My name is Kristal Venice Gamboa. I am a student
++                who is passionate about technology and web
++                development. I enjoy learning new programming
++                languages and creating simple websites.
++                My goal is to become a professional web developer.
++            </p>
++        </div>
++    </section>
++
++    <section id="skills">
++        <h2>My Skills</h2>
++
++        <ul class="skills-list">
++            <li>HTML</li>
++            <li>CSS</li>
++            <li>JavaScript</li>
++            <li>PHP</li>
++            <li>MySQL</li>
++            <li>Git</li>
++        </ul>
++    </section>
++
++
++    <section id="projects">
++        <h2>My Projects</h2>
++
++        <div class="projects-container">
++
++            <div class="project-card">
++                <h3>Personal Website</h3>
++                <p>
++                    A simple personal website created using
++                    HTML and CSS to introduce myself.
++                </p>
++                <a href="https://github.com/" target="_blank">
++                    View Project
++                </a>
++            </div>
++
++            <div class="project-card">
++                <h3>Calculator App</h3>
++                <p>
++                    A basic calculator that performs addition,
++                    subtraction, multiplication, and division.
++                </p>
++                <a href="https://github.com/" target="_blank">
++                    View Project
++                </a>
++            </div>
++
++            <div class="project-card">
++                <h3>Student Registration</h3>
++                <p>
++                    A student registration form designed using
++                    HTML and CSS.
++                </p>
++                <a href="https://github.com/" target="_blank">
++                    View Project
++                </a>
++            </div>
++
++        </div>
++    </section>
++
++    <section id="contact">
++        <h2>Contact Me</h2>
++
++        <form action="#" method="post">
++
++            <input
++                type="text"
++                name="name"
++                placeholder="Your Name"
++                required
++            >
++
++            <input
++                type="email"
++                name="email"
++                placeholder="Your Email"
++                required
++            >
++
++            <input
++                type="text"
++                name="subject"
++                placeholder="Subject"
++                required
++            >
++
++            <textarea
++                name="message"
++                placeholder="Your Message"
++                required
++            ></textarea>
++
++            <button type="submit">Submit</button>
++
++        </form>
++    </section>
++
++    <!-- Footer -->
++    <footer>
++        <p>&copy; 2026 Kristal Venice Gamboa. All Rights Reserved.</p>
++        <p>Student Portfolio | Created using HTML and CSS</p>
++    </footer>
++</body>
++</html>
+\ No newline at end of file
+
+commit 7f60f359ae5250b33588cc325795a354246f9f00
+Author:     KVHIEE <kpg9833@students.uc-bcf.edu.ph>
+AuthorDate: 2026-09-15 11:49:39 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-15 11:49:39 +0800
+
+    Initial commit
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..99f5971
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++# webtech
+\ No newline at end of file
