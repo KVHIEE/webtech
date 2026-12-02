@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 3 - Typography & Color</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Readable Web Typography</h1>
+
+  <h2>Why Line Height Matters</h2>
+  <p>
+    Generous line spacing gives the eye a clear path from the end of one line to the start of the next. Tightly packed text feels cramped and increases reading fatigue.
+  </p>
+  <p>
+    Pairing legible sans-serif typefaces with high-contrast text and background colors keeps articles easy to scan on both monitors and phones.
+  </p>
+
+  <h2>Contrast and Hierarchy</h2>
+  <p>
+    Clear size differences between headings and body text show structure immediately while keeping paragraphs comfortable to read at length.
+  </p>
+
+  <ul>
+    <li>Keep body text around 16px for comfortable reading.</li>
+    <li>Use a line-height near 1.5 to 1.7 for multi-line paragraphs.</li>
+    <li>Ensure sufficient contrast between text and background colors.</li>
+  </ul>
+
+  <p>
+    Read more at <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>.
+  </p>
+</body>
+</html>
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 28px;
+}
+
+h1 {
+  font-size: 32px;
+  color: #0f172a;
+  text-align: center;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 22px;
+  color: #14532d;
+  margin-top: 24px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  line-height: 1.8;
+  padding-left: 24px;
+}
+
+a {
+  color: #145da0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

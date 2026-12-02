@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 5 - Flexbox Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card-container">
+    <div class="card">
+      <h2>HTML</h2>
+      <p>Structures headings, paragraphs, lists, links, and semantic sections on a page.</p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Learn HTML</a>
+    </div>
+
+    <div class="card">
+      <h2>CSS</h2>
+      <p>Controls visual styling, typography, spacing, colors, and responsive layouts.</p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">Learn CSS</a>
+    </div>
+
+    <div class="card">
+      <h2>JavaScript</h2>
+      <p>Adds interactivity, dynamic state updates, and client-side behavior to web pages.</p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">Learn JavaScript</a>
+    </div>
+  </div>
+</body>
+</html>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  margin: 0;
+  padding: 24px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center; /* Try space-between to push outer cards to edges */
+  align-items: stretch;    /* Try center to vertically center cards instead of equal height */
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 220px;
+  max-width: 300px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card a {
+  color: #145da0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}

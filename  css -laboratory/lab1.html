@@ -1,11 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 1 - CSS Methods</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    h1 {
+      color: darkblue;
+    }
+  </style>
 </head>
 <body>
-    
+  <h1>My First CSS Page</h1>
+
+  <p style="color: #1f4e78; font-weight: bold;">
+    CSS separates document structure in HTML from visual presentation so pages stay consistent and easy to maintain.
+  </p>
+
+  <p>
+    Using CSS lets you control colors, typography, spacing, and responsive layouts across one or many web pages from a single place.
+  </p>
 </body>
 </html>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e5e7eb; /* light gray */
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 24px;
+}
+
+p {
+  font-size: 16px;
+}

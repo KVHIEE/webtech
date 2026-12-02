@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 4 - CSS Box Model</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Content Box</h2>
+    <p>Holds the actual text or media inside the element.</p>
+  </div>
+
+  <div class="card">
+    <h2>Padding &amp; Border</h2>
+    <p>Padding creates inner breathing room; the border frames the box.</p>
+  </div>
+
+  <div class="card">
+    <h2>Outer Margin</h2>
+    <p>Margin separates neighboring boxes from one another.</p>
+  </div>
+</body>
+</html>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+.card {
+  width: 280px;
+  padding: 24px;
+  margin: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #1e293b;
+}
+
+.card p {
+  margin-bottom: 0;
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.5;
+}
